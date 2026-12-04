@@ -101,17 +101,15 @@ Duplicate domains, including `www.` variants, are checked once.
 
 ## Pricing
 
-You pay per domain checked, and the price depends only on your proxy setting:
+You pay per domain checked. The price depends on your proxy setting and your Apify plan (per 1,000 domains):
 
-| Proxy setting           | Per 1,000 domains |
-| ----------------------- | ----------------: |
-| No proxy (default)      |        **$12.00** |
-| Apify datacenter proxy  |            $18.00 |
-| Apify residential proxy |            $24.00 |
+| Proxy setting           | Free & Starter |  Scale | Business |
+| ----------------------- | -------------: | -----: | -------: |
+| No proxy (default)      |     **$12.00** | $10.80 |    $9.60 |
+| Apify datacenter proxy  |         $18.00 | $16.20 |   $14.40 |
+| Apify residential proxy |         $24.00 | $21.60 |   $19.20 |
 
-**No proxy is the recommended choice.** It's the cheapest and about 30% faster than a proxied run. If Google blocks the run, it automatically continues through datacenter proxy at no extra cost.
-
-Want a second look at some results? Re-run just the `No` domains with no proxy. For example, 1,000 domains with 400 `No` results costs $16.80 in total, versus $24.00 for one residential run.
+**Start with no proxy.** It's the cheapest, and if Google blocks the run, it automatically continues through datacenter proxy at no extra cost.
 
 ## Use cases
 

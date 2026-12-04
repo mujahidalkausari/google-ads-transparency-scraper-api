@@ -22,11 +22,11 @@ Google's Transparency Center has no advertiser listed for that domain in the sel
 
 ### How much does it cost?
 
-You pay per domain checked: $12 per 1,000 with no proxy (the default), $18 with Apify datacenter proxy, $24 with Apify residential proxy. Apify's free tier lets you try it first.
+You pay per domain checked: $12 per 1,000 with no proxy (the default), $18 with Apify datacenter proxy, $24 with Apify residential proxy, on Apify's Free and Starter plans. Scale plans pay 10% less and Business plans 20% less. Apify's free tier lets you try it first.
 
 ### Which proxy setting should I use?
 
-No proxy. It's the cheapest and about 30% faster than a proxied run, and if Google blocks the run, it automatically continues through datacenter proxy at no extra cost.
+Start with no proxy. It's the cheapest, and if Google blocks the run, it automatically continues through datacenter proxy at no extra cost.
 
 ### How long does it take?
 
