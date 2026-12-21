@@ -2,7 +2,7 @@
 
 ### How do I check if a website runs Google Ads?
 
-Paste the website's domain into the [Google Ads Transparency Scraper](https://apify.com/alkausari_mujahid/google-ads-transparency-scraper) and start a run. For each domain you get Yes or No, roughly how many ads, when an ad was last shown, the ad format, and a link to the ads on Google's Ads Transparency Center. It works for one domain or for thousands.
+Paste the website's domain into the [Google Ads Scraper & Domain Checker](https://apify.com/alkausari_mujahid/google-ads-transparency-scraper) and start a run. For each domain you get Yes or No, roughly how many ads, when an ad was last shown, the ad format, and a link to the ads on Google's Ads Transparency Center. It works for one domain or for thousands.
 
 ### How do I check many domains at once?
 
@@ -18,7 +18,7 @@ Yes. Set `region` to a two-letter country code such as `US`, `GB` or `DE`. Leave
 
 ### What does "No" mean?
 
-Google's Transparency Center has no advertiser listed for that domain in the selected region. A business could still advertise under a different domain or a parent company's name. If you want a second look at some `No` results, re-run just those domains; with no proxy that costs about 1 cent per domain.
+Google's Transparency Center has no advertiser listed for that domain in the selected region. A business could still advertise under a different domain or a parent company's name. Google also doesn't keep old ads forever, so a business that stopped long ago can show `No`. If you want a second look at some `No` results, re-run just those domains; with no proxy that costs about 1 cent per domain.
 
 ### How much does it cost?
 

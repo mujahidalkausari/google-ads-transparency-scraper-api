@@ -1,6 +1,6 @@
-# Google Ads Transparency Scraper: check if any domain runs Google Ads
+# Google Ads Scraper & Domain Checker: check if any website runs Google Ads
 
-Paste a list of websites and find out, for each one, whether it has **ever run Google Ads**: Yes or No, roughly how many ads, when an ad was last shown, the ad format, and a direct link to the ads on Google's Ads Transparency Center.
+Paste a list of websites and find out, for each one, whether it **runs Google Ads, or used to**: Yes or No, roughly how many ads, when the latest one was shown, the ad format, and a direct link to the ads on Google's Ads Transparency Center.
 
 **▶ [Run it on Apify](https://apify.com/alkausari_mujahid/google-ads-transparency-scraper)**: no code needed. Or call it from your own code through the API, as shown below.
 

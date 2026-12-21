@@ -1,13 +1,13 @@
 # Use cases
 
-The [Google Ads Transparency Scraper](https://apify.com/alkausari_mujahid/google-ads-transparency-scraper) answers one question for every domain on a list: has this business ever run Google Ads? Here is how people use that answer.
+The [Google Ads Scraper & Domain Checker](https://apify.com/alkausari_mujahid/google-ads-transparency-scraper) answers one question for every domain on a list: does this business run Google Ads, or did it in the past? Here is how people use that answer.
 
 ## Find new clients for a marketing agency
 
 Check a list of local businesses (from a directory, a map search, or your CRM) and split it in two:
 
-- **No ads:** businesses that have never advertised on Google. Pitch them a first campaign.
-- **Yes:** businesses already spending on ads. Offer an audit, better creative, or landing-page work. The ad count and last-shown date show how active they are.
+- **No:** businesses Google lists no ads for. Pitch them a first campaign.
+- **Yes:** businesses that advertise, or did until recently. Offer an audit, better creative, or landing-page work. The ad count and last-shown date show how active they are.
 
 ## Watch your competitors
 
