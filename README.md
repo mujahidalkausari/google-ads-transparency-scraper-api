@@ -121,4 +121,4 @@ More in [docs/use-cases.md](docs/use-cases.md). Common questions are answered in
 
 ## Support
 
-Questions, bugs or custom work: open an issue on the [Actor's Apify page](https://apify.com/alkausari_mujahid/google-ads-transparency-scraper) or email **alkausarimujahid@gmail.com**.
+Questions, bugs or custom work: open an issue on the [Actor's Apify page](https://apify.com/alkausari_mujahid/google-ads-transparency-scraper) or get in touch through [AyzalSoft](https://ayzalsoft.com).

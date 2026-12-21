@@ -3,7 +3,7 @@ MIT License
 Copyright (c) 2026 mujahidalkausari
 
 This license covers the example scripts, sample data and documentation in this
-repository. It does not cover the Google Ads Transparency Scraper Actor itself,
+repository. It does not cover the Google Ads Scraper & Domain Checker Actor itself,
 which runs on the Apify platform and is not part of this repository.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
